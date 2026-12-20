@@ -4,8 +4,8 @@ import { Link } from "wouter";
 
 const STORAGE = "/assets/";
 const members = [
-  { number: "01", name: "Abhishek Damale", role: "Co-founder + Developer", education: "3rd Year Engineering Student · Computer Science · Savitribai Phule Pune University", focus: "Strategy, positioning, web development, and the question that makes the whole thing click.", email: "abhishekdamale67@gmail.com", phone: "9112658707", instagram: "https://www.instagram.com/abhishek_damale006?igsi=YTF1NTM3bHJ1ZDdr", photo: `${STORAGE}abhishek-portrait.svg`, tone: "coral" },
-  { number: "02", name: "Yash Mete", role: "Co-founder + Developer", education: "3rd Year Engineering Student · Computer Science · Savitribai Phule Pune University", focus: "Digital systems, social momentum, and the details people remember.", email: "yashmete266@gmail.com", phone: "8378976036", instagram: "https://www.instagram.com/yash_mete_patil?igsi=OGRpbXZ5OWtvcWJh", photo: `${STORAGE}yash-portrait.svg`, tone: "blue" },
+  { number: "01", name: "Yash Mete", role: "Founder", education: "3rd Year Engineering Student · Computer Science · Savitribai Phule Pune University", focus: "Digital systems, social momentum, and the details people remember.", email: "yashmete266@gmail.com", phone: "8378976036", instagram: "https://www.instagram.com/yash_mete_patil?igsi=OGRpbXZ5OWtvcWJh", photo: `${STORAGE}yash-portrait.svg`, tone: "blue" },
+  { number: "02", name: "Abhishek Damale", role: "Co-founder", education: "3rd Year Engineering Student · Computer Science · Savitribai Phule Pune University", focus: "Strategy, positioning, web development, and the question that makes the whole thing click.", email: "abhishekdamale67@gmail.com", phone: "9112658707", instagram: "https://www.instagram.com/abhishek_damale006?igsi=YTF1NTM3bHJ1ZDdr", photo: `${STORAGE}abhishek-portrait.svg`, tone: "coral" },
 ];
 
 const destinations = [

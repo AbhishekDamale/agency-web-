@@ -54,8 +54,8 @@ type ProjectDraft = Omit<Project, "id" | "number">;
 type FounderProfile = { name: string; initials: string; role: string; email?: string; phone?: string; instagram?: string; education: string; focus: string; color: "coral" | "blue" | "navy"; photo: string };
 
 const founderProfiles: FounderProfile[] = [
-  { name: "Abhishek Damale", initials: "AD", role: "Co-founder + Developer", email: "abhishekdamale67@gmail.com", phone: "9112658707", instagram: "https://www.instagram.com/abhishek_damale006?igsi=YTF1NTM3bHJ1ZDdr", education: "3rd Year Engineering Student · Computer Science · Savitribai Phule Pune University", focus: "Web development, digital systems, and turning early ideas into useful online experiences.", color: "coral", photo: ABHISHEK_PHOTO },
-  { name: "Yash Mete", initials: "YM", role: "Co-founder + Developer", email: "yashmete266@gmail.com", phone: "8378976036", instagram: "https://www.instagram.com/yash_mete_patil?igsi=OGRpbXZ5OWtvcWJh", education: "3rd Year Engineering Student · Computer Science · Savitribai Phule Pune University", focus: "Web development, social growth, and the details that make a digital presence feel clear and memorable.", color: "blue", photo: YASH_PHOTO },
+  { name: "Abhishek Damale", initials: "AD", role: "Co-founder", email: "abhishekdamale67@gmail.com", phone: "9112658707", instagram: "https://www.instagram.com/abhishek_damale006?igsi=YTF1NTM3bHJ1ZDdr", education: "3rd Year Engineering Student · Computer Science · Savitribai Phule Pune University", focus: "Web development, digital systems, and turning early ideas into useful online experiences.", color: "coral", photo: ABHISHEK_PHOTO },
+  { name: "Yash Mete", initials: "YM", role: "Founder", email: "yashmete266@gmail.com", phone: "8378976036", instagram: "https://www.instagram.com/yash_mete_patil?igsi=OGRpbXZ5OWtvcWJh", education: "3rd Year Engineering Student · Computer Science · Savitribai Phule Pune University", focus: "Web development, social growth, and the details that make a digital presence feel clear and memorable.", color: "blue", photo: YASH_PHOTO },
 ];
 
 const defaultProjects: Project[] = [
