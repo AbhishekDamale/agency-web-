@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none">
+  <rect width="400" height="480" fill="#131B2E"/>
+  <circle cx="200" cy="175" r="76" fill="#FF5A4E" fill-opacity="0.18" stroke="#FF5A4E" stroke-width="2"/>
+  <text x="200" y="194" text-anchor="middle" fill="#F5F0E8" font-family="system-ui, sans-serif" font-size="56" font-weight="700">AD</text>
+  <rect x="64" y="308" width="272" height="1" fill="#2A3655"/>
+  <text x="200" y="356" text-anchor="middle" fill="#F5F0E8" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Abhishek Damale</text>
+  <text x="200" y="386" text-anchor="middle" fill="#D9F99D" font-family="system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="1">CO-FOUNDER · STRATEGY &amp; WEB</text>
+</svg>

@@ -5,16 +5,19 @@
 */
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import NotFound from "@/pages/NotFound";
+import { Suspense, lazy, useEffect } from "react";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
-import { useEffect } from "react";
-import Home from "./pages/Home";
-import CompactHome from "./pages/CompactHome";
-import { PackagesPage, PastWorkPage, ServicesPage } from "./pages/DetailPages";
-import ExplorePage from "./pages/ExplorePage";
-import TeamPage from "./pages/TeamPage";
+
+const Home = lazy(() => import("./pages/Home"));
+const CompactHome = lazy(() => import("./pages/CompactHome"));
+const ExplorePage = lazy(() => import("./pages/ExplorePage"));
+const TeamPage = lazy(() => import("./pages/TeamPage"));
+const NotFound = lazy(() => import("./pages/NotFound"));
+const PackagesPage = lazy(() => import("./pages/DetailPages").then((m) => ({ default: m.PackagesPage })));
+const PastWorkPage = lazy(() => import("./pages/DetailPages").then((m) => ({ default: m.PastWorkPage })));
+const ServicesPage = lazy(() => import("./pages/DetailPages").then((m) => ({ default: m.ServicesPage })));
 
 function ContactRoute() {
   useEffect(() => {
@@ -47,7 +50,15 @@ export default function App() {
       <ThemeProvider defaultTheme="light">
         <TooltipProvider>
           <Toaster />
-          <Router />
+          <Suspense
+            fallback={
+              <div className="min-h-screen flex items-center justify-center bg-[#f5f0e8] text-[#131b2e] text-sm font-medium">
+                Loading…
+              </div>
+            }
+          >
+            <Router />
+          </Suspense>
         </TooltipProvider>
       </ThemeProvider>
     </ErrorBoundary>

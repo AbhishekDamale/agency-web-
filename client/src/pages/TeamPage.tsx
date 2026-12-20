@@ -2,11 +2,10 @@
 import { ArrowDownRight, ArrowUpRight, Instagram, Mail, Phone } from "lucide-react";
 import { Link } from "wouter";
 
-const STORAGE = "/manus-storage/";
+const STORAGE = "/assets/";
 const members = [
-  { number: "01", name: "Abhishek Damale", role: "Co-founder + Developer", education: "3rd Year Engineering Student · Computer Science · Savitribai Phule Pune University", focus: "Strategy, positioning, web development, and the question that makes the whole thing click.", email: "abhishekdamale67@gmail.com", phone: "9112658707", instagram: "https://www.instagram.com/abhishek_damale006?igsi=YTF1NTM3bHJ1ZDdr", photo: `${STORAGE}abhishek-damale-portrait_abc61bb6.png`, tone: "coral" },
-  { number: "02", name: "Yash Mete", role: "Co-founder + Developer", education: "3rd Year Engineering Student · Computer Science · Savitribai Phule Pune University", focus: "Digital systems, social momentum, and the details people remember.", email: "yashmete266@gmail.com", phone: "8378976036", instagram: "https://www.instagram.com/yash_mete_patil?igsi=OGRpbXZ5OWtvcWJh", photo: `${STORAGE}yash-mete-portrait_cf15b695.jpeg`, tone: "blue" },
-  { number: "03", name: "Himanshu Kharwade", role: "Engineering Student · Social Media & Design Head", education: "Engineering Student · AIDS Department", focus: "Social media coordination, visual design, and a sharper public-facing signal.", phone: "9158515720", instagram: "https://www.instagram.com/himanshunplugged?igsi=MTNvMjhlcXk3ZjEzYQ==", photo: `${STORAGE}himanshu-kharwade-portrait_9e9d475c.jpeg`, tone: "navy" },
+  { number: "01", name: "Abhishek Damale", role: "Co-founder + Developer", education: "3rd Year Engineering Student · Computer Science · Savitribai Phule Pune University", focus: "Strategy, positioning, web development, and the question that makes the whole thing click.", email: "abhishekdamale67@gmail.com", phone: "9112658707", instagram: "https://www.instagram.com/abhishek_damale006?igsi=YTF1NTM3bHJ1ZDdr", photo: `${STORAGE}abhishek-portrait.svg`, tone: "coral" },
+  { number: "02", name: "Yash Mete", role: "Co-founder + Developer", education: "3rd Year Engineering Student · Computer Science · Savitribai Phule Pune University", focus: "Digital systems, social momentum, and the details people remember.", email: "yashmete266@gmail.com", phone: "8378976036", instagram: "https://www.instagram.com/yash_mete_patil?igsi=OGRpbXZ5OWtvcWJh", photo: `${STORAGE}yash-portrait.svg`, tone: "blue" },
 ];
 
 const destinations = [

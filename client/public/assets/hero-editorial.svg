@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" rx="24" fill="#F5F0E8"/>
+  <g opacity="0.35" stroke="#1D4ED8" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M0 500H800"/>
+    <path d="M100 0V600M200 0V600M300 0V600M400 0V600M500 0V600M600 0V600M700 0V600"/>
+  </g>
+  <rect x="72" y="76" width="380" height="448" rx="18" fill="#131B2E"/>
+  <rect x="104" y="112" width="120" height="28" rx="14" fill="#FF5A4E"/>
+  <text x="122" y="131" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">GROWTH LEDGER</text>
+  <text x="104" y="196" fill="#F5F0E8" font-family="system-ui, sans-serif" font-size="34" font-weight="700">Local Ambition</text>
+  <text x="104" y="238" fill="#D9F99D" font-family="system-ui, sans-serif" font-size="34" font-weight="700">Global Demand.</text>
+  <path d="M104 420L196 348L268 380L368 276L416 296" stroke="#FF5A4E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="368" cy="276" r="9" fill="#D9F99D"/>
+  <rect x="492" y="128" width="236" height="176" rx="16" fill="#FFFFFF" stroke="#131B2E" stroke-width="2"/>
+  <circle cx="540" cy="176" r="22" fill="#FF5A4E" fill-opacity="0.14"/>
+  <path d="M530 176L537 183L551 169" stroke="#FF5A4E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="520" y="232" fill="#131B2E" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Conversion Ready</text>
+  <text x="520" y="260" fill="#4B5563" font-family="system-ui, sans-serif" font-size="14">Strategy · Social · Web</text>
+  <rect x="492" y="332" width="236" height="148" rx="16" fill="#D9F99D" stroke="#131B2E" stroke-width="2"/>
+  <text x="520" y="384" fill="#131B2E" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">ACTIVE MARKETS</text>
+  <text x="520" y="434" fill="#131B2E" font-family="system-ui, sans-serif" font-size="42" font-weight="800">Local → Global</text>
+</svg>
